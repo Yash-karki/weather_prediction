@@ -1,0 +1,14 @@
+body {
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: linear-gradient(180deg, #0f172a 0%, #071033 100%);
+  color: #e6eef8;
+}
+.container{
+  max-width: 920px; margin: 24px auto; padding: 20px; border-radius: 16px; backdrop-filter: blur(6px);
+  box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+}
+.card{ padding: 18px; border-radius: 12px; margin-bottom: 14px; }
+.header{ display:flex; align-items:center; justify-content:space-between }
+.state-badge{ padding:8px 12px; border-radius:999px; background:rgba(255,255,255,0.03); }
+.weather-icon{ font-size:48px; }
